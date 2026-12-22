@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 550 500"
+   font-family="Arial, Helvetica, sans-serif"
+   font-weight="bold"
+   font-size="17"
+   version="1.1"
+   id="svg50"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <!-- ============================================================
+       One Pager "After" v1（補完再構成版 2026-07-03 草稿）
+       ※ v0 は存在しない: 印刷（p.570）の After は空枠（スキャン確認済み・
+          校閲メモ参照）。本図は全体が v1 編集＝ Before/During と本文からの再構成。
+       スタイル規約は onepager_before.svg / onepager_during.svg と同一。
+
+       本図が先取りしている解釈（v2 級の選択。要検討・要注記）:
+         1. PC は 4 の次のトークン箱を指す（eval 規約＝次の未消費位置。
+            続きのトークン箱は本文 "We start in the middle of a method..."
+            に基づく v1 補完で、Before/During v1 にも同じ箱を追加済み）
+         2. During の下段 MESSENGER と INT クラス箱は描かない（役目を終え
+            e が送り手 MESSENGER に戻った、という読み）
+         3. result は e と同格のレジスタ箱として描く（本文 "result holds the
+            result of a send" に準拠）。新しい INT インスタンス MAG|7 を指す
+         4. メッセージベクタと 3・+・4 のインスタンスは Before のまま残る
+            （Kay 2012: APPLY は何も消費しない——「メッセージを食べる」比喩は
+            不正確、の視覚化）
+       ============================================================ -->
+  <defs
+     id="defs2">
+    <marker
+       id="arrow"
+       viewBox="0 0 10 10"
+       refX="8"
+       refY="5"
+       markerWidth="6.5"
+       markerHeight="5.5"
+       orient="auto-start-reverse"
+       preserveAspectRatio="none">
+      <path
+         d="M 0 0 L 10 5 L 0 10 z"
+         fill="black"
+         id="path1" />
+    </marker>
+    <pattern
+       id="stipple"
+       width="4"
+       height="4"
+       patternUnits="userSpaceOnUse">
+      <rect
+         width="4"
+         height="4"
+         fill="white"
+         id="rect1" />
+      <circle
+         cx="1"
+         cy="1"
+         r="0.7"
+         fill="#888"
+         id="circle1" />
+      <circle
+         cx="3"
+         cy="3"
+         r="0.7"
+         fill="#888"
+         id="circle2" />
+    </pattern>
+  </defs>
+  <rect
+     x="19.594526"
+     y="17.890656"
+     width="522.7381"
+     height="465.07065"
+     fill="#ffffff"
+     id="rect2" />
+  <g
+     id="trace"
+     stroke-linecap="round">
+    <!-- 外枠（Before より下に result 段ぶん拡張） -->
+    <rect
+       id="frame"
+       x="23.74032"
+       y="21.813219"
+       width="514.2597"
+       height="456.18677"
+       fill="none"
+       stroke="#000000"
+       stroke-width="1.6" />
+    <!-- e レジスタ（送り手 MESSENGER に戻っている） -->
+    <g
+       id="e-register"
+       fill="none"
+       stroke="black">
+      <text
+         x="27.40262"
+         y="52.452171"
+         fill="#000000"
+         stroke="none"
+         id="text2">e</text>
+      <rect
+         x="39.400002"
+         y="35.969025"
+         width="44"
+         height="26"
+         stroke-width="1.3"
+         id="rect3" />
+      <path
+         d="M 61.012984,49.230074 C 58.870043,70.206726 68.9623,75.737935 91.133829,72.33246"
+         stroke-width="2.5"
+         marker-end="url(#arrow)"
+         id="path3"
+         sodipodi:nodetypes="cc" />
+    </g>
+    <!-- MESSENGER 表（Before と同一の送り手コンテキスト） -->
+    <g
+       id="messenger">
+      <rect
+         x="175.4"
+         y="71.8"
+         width="127.1"
+         height="20"
+         fill="url(#stipple)"
+         id="rect4" />
+      <rect
+         x="95.5"
+         y="71.8"
+         width="207"
+         height="140"
+         fill="none"
+         stroke="black"
+         stroke-width="1.5"
+         id="rect5" />
+      <line
+         x1="175.4"
+         y1="71.8"
+         x2="175.4"
+         y2="211.8"
+         stroke="black"
+         stroke-width="1.1"
+         id="line5" />
+      <g
+         stroke="black"
+         stroke-width="1"
+         id="g11">
+        <line
+           x1="95.5"
+           y1="91.8"
+           x2="302.5"
+           y2="91.8"
+           id="line6" />
+        <line
+           x1="95.5"
+           y1="111.8"
+           x2="302.5"
+           y2="111.8"
+           id="line7" />
+        <line
+           x1="95.5"
+           y1="131.8"
+           x2="302.5"
+           y2="131.8"
+           id="line8" />
+        <line
+           x1="95.5"
+           y1="151.8"
+           x2="302.5"
+           y2="151.8"
+           id="line9" />
+        <line
+           x1="95.5"
+           y1="171.8"
+           x2="302.5"
+           y2="171.8"
+           id="line10" />
+        <line
+           x1="95.5"
+           y1="191.8"
+           x2="302.5"
+           y2="191.8"
+           id="line11" />
+      </g>
+      <g
+         id="g19">
+        <text
+           x="99"
+           y="87"
+           id="text11">CLASS</text>
+        <text
+           x="179"
+           y="87"
+           id="text12">MESSENGER</text>
+        <text
+           x="99"
+           y="107"
+           id="text13">SENDER</text>
+        <text
+           x="99"
+           y="127"
+           id="text14">GLOBAL</text>
+        <text
+           x="99"
+           y="147"
+           id="text15">SELF</text>
+        <text
+           x="99"
+           y="167"
+           id="text16">PC</text>
+        <text
+           x="99"
+           y="187"
+           id="text17">MSG</text>
+        <text
+           x="99"
+           y="207"
+           id="text18">RTN</text>
+        <text
+           x="179"
+           y="207"
+           id="text19">APPLY</text>
+      </g>
+    </g>
+    <!-- 場外へのポインタ（Before と同一）。v1 規約: 実体ポインタは実線／点線は PC のみ -->
+    <g
+       id="env-pointers"
+       fill="none"
+       stroke="black"
+       stroke-width="2.5">
+      <path
+         id="messenger-ptr"
+         d="M 239.3,73.7 C 253.05968,55.156042 253.28702,34.677004 253.18702,22.577004"
+         sodipodi:nodetypes="cc" />
+      <path
+         id="sender-ptr"
+         d="m 291.9,103.5 c 49.4,-6.6 28.57153,-70.648964 25.17153,-80.448964"
+         sodipodi:nodetypes="cc" />
+      <path
+         id="global-ptr"
+         d="m 289.4,121.8 c 46.88994,4.99118 82.44548,-55.447048 57.23759,-98.597028"
+         sodipodi:nodetypes="cc" />
+      <path
+         id="self-ptr"
+         d="M 286.8,143.4 C 366.24318,153.81137 394.2412,54.437482 390.37266,23.077004"
+         sodipodi:nodetypes="cc" />
+    </g>
+    <!-- PC → 4 の次のトークン箱（eval 規約＝次の未消費位置） / MSG → ベクタ先頭 -->
+    <g
+       id="pc-msg-pointers"
+       fill="none"
+       stroke="black"
+       stroke-width="2.5">
+      <path
+         id="pc-ptr"
+         stroke-dasharray="2.5, 5"
+         d="m 285,160.5 c 67,7.5 98.44419,49.07403 78.44419,102.07403"
+         marker-end="url(#arrow)"
+         sodipodi:nodetypes="cc" />
+      <path
+         id="msg-ptr"
+         d="m 281.5,181 c 47.3,8.1 42.7,44.3 -13.4,43.5 -35.4,-0.6 -97.2,-2.5 -104.4,-2.5 -63.1,-0.1 -56.70262,10.66629 -68.10262,31.16629"
+         marker-end="url(#arrow)"
+         sodipodi:nodetypes="cccc" />
+    </g>
+    <!-- メッセージベクタ（Before と同一——APPLY は何も消費しない） -->
+    <g
+       id="message-vector">
+      <g
+         fill="none"
+         stroke="black"
+         stroke-width="1.4"
+         id="g24">
+        <rect
+           x="94"
+           y="257"
+           width="49"
+           height="23"
+           id="rect19" />
+        <rect
+           x="143"
+           y="257"
+           width="49"
+           height="23"
+           id="rect20" />
+        <rect
+           x="192"
+           y="257"
+           width="49"
+           height="23"
+           id="rect21" />
+        <rect
+           x="241"
+           y="257"
+           width="49"
+           height="23"
+           id="rect22" />
+        <rect
+           x="290"
+           y="257"
+           width="49"
+           height="23"
+           id="rect23" />
+        <rect
+           x="339"
+           y="257"
+           width="49"
+           height="23"
+           id="rect24" />
+      </g>
+      <g
+         fill="black"
+         id="g26">
+        <circle
+           cx="122.7"
+           cy="268.7"
+           r="5"
+           id="circle24" />
+        <circle
+           cx="145"
+           cy="268.7"
+           r="5"
+           id="circle25" />
+        <circle
+           cx="167.3"
+           cy="268.7"
+           r="5"
+           id="circle26" />
+      </g>
+    </g>
+    <!-- ベクタ各セル → インスタンス（Before と同一） -->
+    <g
+       id="token-pointers"
+       fill="none"
+       stroke="black"
+       stroke-width="2.5">
+      <path
+         d="m 216.70843,265.18554 c -35.87712,52.44262 -144.226486,5.84334 -166.799996,58.7"
+         marker-end="url(#arrow)"
+         id="path26"
+         sodipodi:nodetypes="cc" />
+      <path
+         d="m 266.2,270.6 c -1.5519,11.83344 -44.43705,19.06285 -57.19639,52.98434"
+         marker-end="url(#arrow)"
+         id="path27"
+         sodipodi:nodetypes="cc" />
+      <path
+         d="m 311.1,271.3 c 15.76747,30.6012 39.64039,18.01879 57.80241,52.28434"
+         marker-end="url(#arrow)"
+         id="path28"
+         sodipodi:nodetypes="cc" />
+    </g>
+    <!-- インスタンス箱（3・+・4 はそのまま残る。値 4 は v1 の本文整合） -->
+    <g
+       id="instances">
+      <g
+         id="int-left"
+         transform="translate(47.8,327.5)">
+        <rect
+           x="75.7"
+           y="0"
+           width="67.8"
+           height="23"
+           fill="url(#stipple)"
+           id="rect28" />
+        <rect
+           x="0"
+           y="0"
+           width="143.5"
+           height="46"
+           fill="none"
+           stroke="black"
+           stroke-width="1.5"
+           id="rect29" />
+        <line
+           x1="0"
+           y1="23"
+           x2="143.5"
+           y2="23"
+           stroke="black"
+           stroke-width="1"
+           id="line29" />
+        <line
+           x1="75.7"
+           y1="0"
+           x2="75.7"
+           y2="46"
+           stroke="black"
+           stroke-width="1"
+           id="line30" />
+        <text
+           x="5"
+           y="17.5"
+           id="text30">CLASS</text>
+        <text
+           x="80.5"
+           y="17.5"
+           id="text31">INT</text>
+        <text
+           x="5"
+           y="40.5"
+           id="text32">MAG</text>
+        <text
+           x="80.5"
+           y="40.5"
+           id="text33">3</text>
+      </g>
+      <g
+         id="sym-mid"
+         transform="translate(208.1,327.5)">
+        <rect
+           x="75.7"
+           y="0"
+           width="67.8"
+           height="23"
+           fill="url(#stipple)"
+           id="rect33" />
+        <rect
+           x="0"
+           y="0"
+           width="143.5"
+           height="46"
+           fill="none"
+           stroke="black"
+           stroke-width="1.5"
+           id="rect34" />
+        <line
+           x1="0"
+           y1="23"
+           x2="143.5"
+           y2="23"
+           stroke="black"
+           stroke-width="1"
+           id="line34" />
+        <line
+           x1="75.7"
+           y1="0"
+           x2="75.7"
+           y2="46"
+           stroke="black"
+           stroke-width="1"
+           id="line35" />
+        <text
+           x="5"
+           y="17.5"
+           id="text35">CLASS</text>
+        <text
+           x="80.5"
+           y="17.5"
+           id="text36">SYM</text>
+        <text
+           x="5"
+           y="40.5"
+           id="text37">VAL</text>
+        <text
+           x="80.5"
+           y="40.5"
+           id="text38">+</text>
+      </g>
+      <g
+         id="int-right"
+         transform="translate(368.3,327.5)">
+        <rect
+           x="75.7"
+           y="0"
+           width="67.8"
+           height="23"
+           fill="url(#stipple)"
+           id="rect38" />
+        <rect
+           x="0"
+           y="0"
+           width="143.5"
+           height="46"
+           fill="none"
+           stroke="black"
+           stroke-width="1.5"
+           id="rect39" />
+        <line
+           x1="0"
+           y1="23"
+           x2="143.5"
+           y2="23"
+           stroke="black"
+           stroke-width="1"
+           id="line39" />
+        <line
+           x1="75.7"
+           y1="0"
+           x2="75.7"
+           y2="46"
+           stroke="black"
+           stroke-width="1"
+           id="line40" />
+        <text
+           x="5"
+           y="17.5"
+           id="text40">CLASS</text>
+        <text
+           x="80.5"
+           y="17.5"
+           id="text41">INT</text>
+        <text
+           x="5"
+           y="40.5"
+           id="text42">MAG</text>
+        <text
+           x="80.5"
+           y="40.5"
+           id="text43">4</text>
+      </g>
+    </g>
+    <!-- ==== After の主役: result レジスタ → 新しい INT インスタンス 7 ==== -->
+    <g
+       id="result-register"
+       fill="none"
+       stroke="black">
+      <text
+         x="29.903614"
+         y="409.63855"
+         fill="#000000"
+         stroke="none"
+         id="text44">result</text>
+      <rect
+         x="82.698792"
+         y="391.43375"
+         width="44"
+         height="26"
+         stroke-width="1.3"
+         id="rect44" />
+      <path
+         d="m 103.79518,404.73494 c 1.30021,24.25 27.11757,25.9006 52.56326,20.21687"
+         stroke-width="2.5"
+         marker-end="url(#arrow)"
+         id="path44"
+         sodipodi:nodetypes="cc" />
+    </g>
+    <g
+       id="int-result"
+       transform="translate(160.43373,423.54217)">
+      <rect
+         x="75.699997"
+         y="0"
+         width="67.800003"
+         height="23"
+         fill="url(#stipple)"
+         id="rect45" />
+      <rect
+         x="0"
+         y="0"
+         width="143.5"
+         height="46"
+         fill="none"
+         stroke="#000000"
+         stroke-width="1.5"
+         id="rect46" />
+      <line
+         x1="0"
+         y1="23"
+         x2="143.5"
+         y2="23"
+         stroke="#000000"
+         stroke-width="1"
+         id="line46" />
+      <line
+         x1="75.699997"
+         y1="0"
+         x2="75.699997"
+         y2="46"
+         stroke="#000000"
+         stroke-width="1"
+         id="line47" />
+      <text
+         x="5"
+         y="17.5"
+         id="text47">CLASS</text>
+      <text
+         x="80.5"
+         y="17.5"
+         id="text48">INT</text>
+      <text
+         x="5"
+         y="40.5"
+         id="text49">MAG</text>
+      <text
+         x="80.5"
+         y="40.5"
+         id="text50">7</text>
+    </g>
+  </g>
+</svg>
